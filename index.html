@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Project</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('products')">Products</a>
+    <a onclick="showPage('cart')">Cart</a>
+    <a onclick="showPage('contact')">Contact</a>
+  </nav>
+
+  <section id="home" class="active">
+    <div class="hero">
+      <h1>Welcome to Our Store</h1>
+      <p>Best products at best prices!</p>
+    </div>
+    <h2>Featured Products</h2>
+    <div id="featured-products"></div>
+  </section>
+
+  <section id="products">
+    <h2>All Products</h2>
+    <div id="products-container"></div>
+  </section>
+
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <textarea id="message" placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
